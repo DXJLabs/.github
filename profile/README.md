@@ -2,9 +2,9 @@
 
 # DXJ Labs
 
-### Building privacy-first software, blockchain products, and trustworthy digital infrastructure.
+### Exploring privacy-first software, blockchain applications, and developer infrastructure.
 
-An independent, early-stage technology product studio based in East Kalimantan, Indonesia.
+An independent development initiative based in East Kalimantan, Indonesia, focused on prototypes and technical research.
 
 </div>
 
@@ -42,27 +42,23 @@ We prioritize products with clear user value rather than using blockchain where 
 
 ---
 
-## Current Product
+## Projects
 
-### [VEIL](https://github.com/DXJLabs/velix)
+### [VINSS](https://github.com/DXJLabs/vinss)
 
-**A private Deal Room for encrypted communication, offer negotiation, payment memos, and escrow coordination on Starknet.**
+A shielded Deal Room for two-party crypto-native transactions on Starknet. VINSS explores encrypted conversation, structured offers, escrow, fulfillment, settlement and verifiable evidence as stages of one deal lifecycle.
 
-VEIL is being developed to help two parties coordinate sensitive transactions without placing plaintext business conversations on a trusted centralized server.
+**Status:** Under development and technical validation, including STRK20 shielded execution. See the repository for implementation details and limitations.
 
-Current product areas include:
+### [Growhaven](https://github.com/ntfound-dev/Growhaven)
 
-- Encrypted on-chain messaging
-- Private offer and counter-offer coordination
-- Encrypted payment memos
-- Escrow negotiation workflows
-- Client-side encryption and decryption
-- Ciphertext-only message discovery
-- Verifiable blockchain transaction records
+A 3D farming, ranching, business and life simulation on Gno.land, developed by the maintainer through a personal repository under the DXJ Labs development identity. Its design includes four interconnected professions, productive NFTs, marketplaces, barter and on-chain economic state.
 
-**Current stage:** Pre-production development and technical validation on Starknet Sepolia.
+**Status:** Working testnet prototype. The public client is configured for Onyx; the unified contract is a release candidate. Independent security review is pending. Stellar/Soroban integration is planned, not deployed.
 
-Detailed product status, architecture, limitations, and implementation notes are maintained in the [VEIL repository](https://github.com/DXJLabs/velix).
+Original software and associated documentation are MIT-licensed. Original artwork and branding have separate terms.
+
+[Application](https://growhaven-pi.vercel.app/) · [Technical documentation](https://github.com/ntfound-dev/Growhaven/tree/main/docs/technical/gno) · [Release status](https://github.com/ntfound-dev/Growhaven/blob/main/docs/technical/gno/current-status.md)
 
 ---
 
@@ -84,18 +80,18 @@ DXJ Labs follows several core principles:
 Our current priorities are:
 
 - Validating the need for private transaction coordination
-- Advancing VEIL from pre-production toward a stable MVP
+- Advancing VINSS toward a validated MVP
 - Strengthening security, recovery, and testing processes
 - Improving product and developer documentation
 - Building ecosystem partnerships
-- Preparing VEIL for grants and future independent funding
+- Exploring ecosystem grants and sustainable development funding
 - Establishing a sustainable foundation for future DXJ Labs products
 
 ---
 
 ## Team
 
-DXJ Labs is currently operated by a small early-stage team.
+Project roles listed by the initiative:
 
 - **Frendi Cahyo Widodo** — Founder & Lead Engineer
 - **Agus** — Co-Founder, Product & Ecosystem
@@ -105,7 +101,7 @@ DXJ Labs is currently operated by a small early-stage team.
 
 ## Status
 
-DXJ Labs and its products are currently in early-stage development.
+DXJ Labs is an early-stage development initiative, not presented as an established company. Projects are at different stages of prototyping and technical validation.
 
 Repositories may contain production-oriented code, testnet deployments, prototypes, research implementations, and experimental components. Each repository documents its own implementation status and limitations.
 
@@ -115,6 +111,6 @@ Repositories may contain production-oriented code, testnet deployments, prototyp
 
 > **Trust the proof, not the promise.**
 
-[VEIL Repository](https://github.com/DXJLabs/velix) · [GitHub Organization](https://github.com/DXJLabs)
+[VINSS](https://github.com/DXJLabs/vinss) · [Growhaven](https://github.com/ntfound-dev/Growhaven) · [GitHub Organization](https://github.com/DXJLabs)
 
 </div>
